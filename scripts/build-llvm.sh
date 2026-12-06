@@ -17,7 +17,7 @@ ROOT=$(cd "$(dirname "$0")/.." && pwd)
 DEST=${1:-$HOME/oxdk-llvm}
 LLVM_TAG=llvmorg-22.1.8
 
-for tool in git cmake ninja; do
+for tool in git cmake ninja-build; do
     if ! command -v "$tool" >/dev/null 2>&1; then
         echo "$tool is needed and was not found."
         echo
